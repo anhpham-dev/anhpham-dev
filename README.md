@@ -36,4 +36,3 @@ I tend to learn by shipping things, then figuring out what I did wrong.
 
 [![Discord](https://img.shields.io/badge/Discord-111111?style=flat-square&logo=discord)](https://discord.com/users/_.anh.pham._)
 [![Instagram](https://img.shields.io/badge/Instagram-111111?style=flat-square&logo=instagram)](https://instagram.com/_.anh_pham._)
-[![Facebook](https://img.shields.io/badge/Facebook-111111?style=flat-square&logo=facebook)](https://facebook.com/anhphamx888)
