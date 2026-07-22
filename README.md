@@ -93,6 +93,7 @@ A full-stack airline management platform.
 `Next.js`
 `TypeScript`
 `Supabase`
+`Python`
 
 Live Demo
 
