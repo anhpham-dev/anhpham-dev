@@ -130,7 +130,7 @@ https://365-panel.vercel.app/
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=ts,python,cpp,java,bash" />
+<img src="https://skillicons.dev/icons?i=ts,python,cpp," />
 </p>
 
 ### Frontend
