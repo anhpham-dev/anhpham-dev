@@ -15,6 +15,4 @@
   <code>~/links</code> &nbsp;
   <a href="https://github.com/anhpham-dev">GitHub</a>
 
-  <sub>Anh Pham · Neofetch card generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
-
 </div>
