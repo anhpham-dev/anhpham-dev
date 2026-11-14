@@ -1,186 +1,31 @@
-<div align="center">
+ <div align="center">
 
-# Anh Pham
-
-### Full Stack Developer • AI Engineering • Building software that scales
-
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+sHub;TypeScript+%7C+Python+%7C+C%2B%2B;Backend+Engineering;Aspiring+Software+Engineer+%40+FAANG" />
-</p>
-
-<p>
-
-<a href="https://github.com/anhpham-dev">
-<img src="https://img.shields.io/github/followers/anhpham-dev?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://github.com/anhpham-dev">
-<img src="https://komarev.com/ghpvc/?username=anhpham-dev&style=for-the-badge"/>
-</a>
-
-</p>
+  <img width="100%" alt="Anh Pham: neofetch-style profile card" src="https://www.gitskins.com/api/section/neofetch?username=anhpham-dev&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F188648527%3Fu%3D98f61439fa3020632a542dfbb57e9070ff8db5ed%26v%3D4&role=Frontend+or+full-stack+engineer&mode=dark&pv=rssivug_CVd0kDtI" />
 
 </div>
 
----
-
-# About Me
-
-```text
-Name      Anh Pham
-Location  Vietnam 🇻🇳
-
-I'm a software developer interested in building scalable backend systems,
-full-stack web applications, developer tooling, and practical AI software.
-
-Current Goal
-→ Software Engineering Internship @ FAANG
-```
-
----
-
-# Featured Projects
-
-## 🚀 sHub
-
-**Status:** Active
-
-A modern monorepo for building scalable applications.
-
-### Highlights
-
-- Modular TurboRepo architecture
-- Shared packages
-- Authentication
-- Reusable UI library
-- Database abstraction
-- AI package
-- Background jobs
-- End-to-end TypeScript
-
-**Tech**
-
-`Next.js`
-`React`
-`TypeScript`
-`Supabase`
-`PostgreSQL`
-`TurboRepo`
-
-Live Demo
-
-https://shub-one.vercel.app/
-
----
-
-## ✈️ 365 Panel
-
-**Status:** Archived
-
-A full-stack airline management platform.
-
-### Features
-
-- Airline dashboard
-- Flight management
-- Booking workflow
-- Passenger management
-- Authentication
-- Responsive interface
-
-**Tech**
-
-`Next.js`
-`TypeScript`
-`Supabase`
-`Python`
-
-Live Demo
-
-https://365-panel.vercel.app/
-
----
-
-# GitHub Statistics
-
-<p align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anhpham-dev&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anhpham-dev&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img width="65%" src="https://streak-stats.demolab.com?user=anhpham-dev&theme=github-dark&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anhpham-dev&theme=github-dark&hide_border=true"/>
-
-</p>
-
----
-
-# Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=ts,python,cpp," />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,supabase" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,cloudflare,vercel,vscode,render" />
-</p>
-
----
-
-# Currently Learning
-
-- Distributed Systems
-- System Design
-- Operating Systems
-- Cloud Infrastructure
-- Machine Learning
-- Kubernetes
-
----
-
-# 2026 Goals
-
-- Build production-grade software
-- Grow **sHub** into a mature platform
-- Contribute to open source
-- Strengthen Data Structures & Algorithms
-
----
+<img width="100%" alt="Anh Pham's projects" src="https://www.gitskins.com/api/section/term-list?username=anhpham-dev&mode=dark&v=2026-11-11&pv=rssivug_CVd0kDtI" />
 
 <div align="center">
 
-### Let's build something great.
+  <a href="https://github.com/anhpham-dev/wakande">wakande</a> ·
+  <a href="https://github.com/anhpham-dev/portfolio">portfolio</a> ·
+  <a href="https://github.com/anhpham-dev/scam-detection">scam-detection</a> ·
+  <a href="https://github.com/anhpham-dev/whless">whless</a> ·
+  <a href="https://github.com/anhpham-dev/ptfs-airline-panel">ptfs-airline-panel</a> ·
+  <a href="https://github.com/anhpham-dev/digital-store">digital-store</a>
+
+</div>
+
+<img width="100%" alt="Languages: Python, TypeScript, JavaScript, HTML, C++, CSS" src="https://www.gitskins.com/api/section/term-stack?username=anhpham-dev&mode=dark&v=2026-11-11&pv=rssivug_CVd0kDtI" />
+
+<img width="100%" alt="The last 26 weeks of contributions, the streak and the year" src="https://www.gitskins.com/api/section/term-log?username=anhpham-dev&mode=dark&v=2026-11-11&pv=rssivug_CVd0kDtI" />
+
+<div align="center">
+
+  <code>~/links</code> &nbsp;
+  <a href="https://github.com/anhpham-dev">GitHub</a>
+
+  <sub>Anh Pham · Neofetch card generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
 
 </div>
