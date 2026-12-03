@@ -1,160 +1,78 @@
-\<!-- ==================== HEADER ==================== -->
+# Anh Pham
 
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B55,100:087F8C&height=190&section=header&text=Anh%20Pham&fontSize=52&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:123B55,100:087F8C\&height=190\&section=header\&text=Anh%20Pham\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=38\&animation=fadeIn)"
-&#x20;   width="100%"
-&#x20;   alt="Anh Pham"
-&#x20; />
-\</p>
+### AI Enthusiast · Developer · Technology Explorer
 
-\<h3 align="center">
-&#x20; AI Enthusiast · Developer · Technology Explorer
-\</h3>
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B55,100:087F8C&height=180&section=header&text=Anh%20Pham&fontSize=48&fontColor=FFFFFF&animation=fadeIn)
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/anhpham-dev](https://github.com/anhpham-dev)">
-&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3500&pause=1200&color=00BFA6&center=true&vCenter=true&width=520&lines=Building+AI-powered+applications;Exploring+software+engineering;Experimenting+with+Linux+and+infrastructure;Learning+by+building+real+projects](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=15\&duration=3500\&pause=1200\&color=00BFA6\&center=true\&vCenter=true\&width=520\&lines=Building+AI-powered+applications;Exploring+software+engineering;Experimenting+with+Linux+and+infrastructure;Learning+by+building+real+projects)" alt="Typing introduction" />
-&#x20; \</a>
-\</p>
+I'm a student developer interested in **Artificial Intelligence, Software Engineering, and Computer Systems**.
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=anhpham-dev&style=flat-square&color=087F8C&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=anhpham-dev\&style=flat-square\&color=087F8C\&label=PROFILE+VIEWS)" alt="Profile views" />
-\</p>
+I enjoy building practical applications, experimenting with emerging technologies, and understanding how things work under the hood.
 
 ---
 
 ## About Me
 
-I'm a student developer interested in artificial intelligence, software engineering, and computer systems.
-
-I enjoy turning ideas into working applications, experimenting with emerging technologies, and understanding how things work under the hood.
-
-- Exploring **Artificial Intelligence and Machine Learning**
-- Building AI-powered applications and practical software tools
-- Experimenting with backend engineering, automation, and system architecture
-- Running Linux environments and self-hosted infrastructure
-- Learning through independent projects and hands-on experimentation
-
-Currently focused on becoming a better engineer, one project at a time.
+| | |
+|---|---|
+| **Currently** | High School Student |
+| **Interests** | AI/ML, Software Engineering, Computer Systems |
+| **Primary Focus** | Building AI-powered applications |
+| **Environment** | Linux, Docker, Self-hosted Infrastructure |
+| **Learning Approach** | Independent projects and hands-on experimentation |
 
 ---
 
-## Tech Stack
+## Technology Stack
 
-**Languages**
+### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,ts,js&theme=dark](https://skillicons.dev/icons?i=python,cpp,ts,js\&theme=dark)" alt="Programming languages" />
-\</p>
+![Python](https://skillicons.dev/icons?i=python) ![C++](https://skillicons.dev/icons?i=cpp) ![TypeScript](https://skillicons.dev/icons?i=ts) ![JavaScript](https://skillicons.dev/icons?i=js)
 
-**Frameworks & Development**
+### Frameworks & Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,react,nextjs,nodejs&theme=dark](https://skillicons.dev/icons?i=fastapi,react,nextjs,nodejs\&theme=dark)" alt="Development frameworks" />
-\</p>
+![FastAPI](https://skillicons.dev/icons?i=fastapi) ![React](https://skillicons.dev/icons?i=react) ![Next.js](https://skillicons.dev/icons?i=nextjs) ![Node.js](https://skillicons.dev/icons?i=nodejs)
 
-**Databases & Infrastructure**
+### Databases & Infrastructure
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,supabase,docker,linux,git,github,cloudflare,vercel&theme=dark](https://skillicons.dev/icons?i=postgres,supabase,docker,linux,git,github,cloudflare,vercel\&theme=dark)" alt="Infrastructure and development tools" />
-\</p>
+![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![Supabase](https://skillicons.dev/icons?i=supabase) ![Docker](https://skillicons.dev/icons?i=docker) ![Linux](https://skillicons.dev/icons?i=linux) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![Cloudflare](https://skillicons.dev/icons?i=cloudflare) ![Vercel](https://skillicons.dev/icons?i=vercel)
 
-**AI & Machine Learning**
+### AI & Machine Learning
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,sklearn,ollama&theme=dark](https://skillicons.dev/icons?i=pytorch,sklearn,ollama\&theme=dark)" alt="AI and machine learning tools" />
-\</p>
+![PyTorch](https://skillicons.dev/icons?i=pytorch) ![Scikit-learn](https://skillicons.dev/icons?i=sklearn) ![Ollama](https://skillicons.dev/icons?i=ollama)
 
 ---
 
-## Featured Projects
+## Areas of Interest
 
-### [Learnify](https://github.com/anhpham-dev/learnify)
-
-An educational assistant designed to improve how students organise and manage their learning.
-
-- Spaced repetition and study reminders
-- AI-assisted Math and Physics study support
-- Telegram and Discord bot integrations
-- Web dashboard for managing learning activities
-
-`Python` `FastAPI` `PostgreSQL` `aiogram`
-
-### ORBIT OS
-
-A personal AI assistant ecosystem combining AI capabilities, automation, and self-hosted infrastructure.
-
-- AI-powered assistant and research workflows
-- Coding assistance and development tools
-- File management and task automation
-- Integration with self-hosted services
-
-`Python` `Docker` `AI/LLMs` `Linux`
-
-### SilentMeetX
-
-An AI-powered meeting transcription and processing system.
-
-- Speech-to-text using Whisper
-- Speaker diarization
-- Local LLM integration for processing transcripts
-- Backend API for managing transcription workflows
-
-`Python` `FastAPI` `Whisper` `Ollama`
-
-### Scam Detector
-
-A machine-learning project focused on identifying potentially fraudulent messages.
-
-- Text classification and scam detection
-- Large-scale dataset cleaning and preprocessing
-- Browser extension integration
-- Experimentation with practical ML workflows
-
-`Python` `Machine Learning` `TypeScript` `Chrome Extensions`
+| Field | Interests |
+|:---|:---|
+| Artificial Intelligence | Machine Learning, Deep Learning, LLMs |
+| Software Engineering | Backend Development, System Design, APIs |
+| Computer Science | Data Structures, Algorithms, C++, Computer Architecture |
+| Infrastructure | Linux, Docker, Networking, Self-hosting |
+| Development | Full-stack Applications, Automation, Developer Tools |
 
 ---
 
-## GitHub Statistics
+## Currently Learning
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/anhpham-dev](https://github.com/anhpham-dev)">
-&#x20;   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=anhpham-dev&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=anhpham-dev\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github\&include_all_commits=true)" alt="GitHub statistics" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/anhpham-dev](https://github.com/anhpham-dev)">
-&#x20;   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anhpham-dev&layout=compact&theme=github_dark&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=anhpham-dev\&layout=compact\&theme=github_dark\&hide_border=true\&langs_count=8)" alt="Most used languages" />
-&#x20; \</a>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/anhpham-dev](https://github.com/anhpham-dev)">
-&#x20;   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=anhpham-dev&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=anhpham-dev\&theme=github-compact\&hide_border=true\&area=true)" width="100%" alt="GitHub contribution activity graph" />
-&#x20; \</a>
-\</p>
+| Technology | Focus |
+|:---|:---|
+| Python | Advanced programming and AI development |
+| C++ | Systems programming and problem solving |
+| TypeScript | Full-stack development |
+| Machine Learning | Model development and evaluation |
+| Linux | System administration and infrastructure |
+| Backend Engineering | Scalable APIs and database architecture |
 
 ---
 
-## Currently Exploring
+## Connect With Me
 
-| Area                 | Focus                                             |
-| :------------------- | :------------------------------------------------ |
-| AI / ML              | Deep Learning, LLMs, AI application development   |
-| Software Engineering | Data Structures, Algorithms, Backend Architecture |
-| Systems              | C++, Linux, Computer Architecture                 |
-| Infrastructure       | Docker, Self-hosting, Networking                  |
-| Development          | TypeScript, React, Full-stack applications        |
+[![GitHub](https://img.shields.io/badge/GitHub-anhpham--dev-181717?style=flat-square&logo=github)](https://github.com/anhpham-dev)
 
 ---
 
-\<p align="center">   \<i>"The best way to learn is to build something."\</i> \</p>
+*Learning, building, experimenting, and improving one project at a time.*
 
-\<p align="center">   \<a href="[https://github.com/anhpham-dev](https://github.com/anhpham-dev)">     \<img src="[https://img.shields.io/badge/GitHub-anhpham--dev-0D1117?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-anhpham--dev-0D1117?style=flat-square\&logo=github\&logoColor=white)" alt="GitHub profile" />   \</a> \</p>
-
-\<p align="center">   \<sub>Learning · Building · Experimenting\</sub> \</p>
-
-\<!-- ==================== FOOTER ==================== -->
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:087F8C,50:123B55,100:0D1117&height=90&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:087F8C,50:123B55,100:0D1117\&height=90\&section=footer)" width="100%" alt="" />
-\</p>
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:087F8C,50:123B55,100:0D1117&height=100&section=footer)
