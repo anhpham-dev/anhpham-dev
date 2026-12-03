@@ -1,8 +1,6 @@
 # Anh Pham
 
-### AI Enthusiast · Developer · Technology Explorer
-
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B55,100:087F8C&height=180&section=header&text=Anh%20Pham&fontSize=48&fontColor=FFFFFF&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B55,100:087F8C&height=180&section=header&text=anhpham-dev&fontSize=48&fontColor=FFFFFF&animation=fadeIn)
 
 I'm a student developer interested in **Artificial Intelligence, Software Engineering, and Computer Systems**.
 
